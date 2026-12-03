@@ -19,7 +19,7 @@ logos:
   right:
     - logos/monash-stacked-reversed-white.svg
 format:
-  sciposter-typst:
+  poster-typst:
     keep-typ: false
 poster:
   size: "a0"
