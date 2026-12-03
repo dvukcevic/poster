@@ -34,9 +34,9 @@ fs::file_move("template.pdf", "examples/template.pdf")
 
 This is a Quarto template that assists you in creating an academic poster using Monash University theming.
 
-It is based on the [quarto-sciposter][] package and rendered with [Typst][].
+It is based on the [sciposter][] template and rendered with [Typst][].
 
-[quarto-sciposter]: https://github.com/chrischizinski/quarto-sciposter
+[sciposter]: https://github.com/chrischizinski/quarto-sciposter
 [Typst]: https://typst.app
 
 

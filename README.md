@@ -8,8 +8,8 @@ This is a Quarto template that assists you in creating an academic
 poster using Monash University theming.
 
 It is based on the
-[quarto-sciposter](https://github.com/chrischizinski/quarto-sciposter)
-package and rendered with [Typst](https://typst.app).
+[sciposter](https://github.com/chrischizinski/quarto-sciposter)
+template and rendered with [Typst](https://typst.app).
 
 ## Creating a new poster
 
