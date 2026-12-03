@@ -1,0 +1,137 @@
+---
+title: "Your research poster title goes here: clear, concise and informative"
+subtitle: "Optional subtitle"
+authors:
+  - name: Marie Curie
+    affiliations:
+      - ref: monash-ebs
+      - ref: monash-dsai
+  - name: Pierre Curie
+    affiliations:
+      - ref: monash-ebs
+affiliations:
+  - id: monash-ebs
+    name: Department of Econometrics and Business Statistics
+  - id: monash-dsai
+    name: Department of Data Science and AI
+bibliography: references.bib
+logos:
+  right:
+    - logos/monash-stacked-reversed-white.svg
+format:
+  sciposter-typst:
+    keep-typ: false
+poster:
+  size: "a0"
+  orientation: "portrait"
+  columns: 2
+  logo-height: 90mm
+  footer:
+    left: "Australian Statistical Conference 2026"
+    center: "github.com/quarto-monash"
+    right: "marie.curie@monash.edu"
+---
+
+::: {.takeaway label="Key finding"}
+Summarise your primary finding in 1–2 bold sentences here so conference attendees scanning from 3 meters away immediately grasp your contribution.
+:::
+
+# Introduction & motivation
+
+State the problem context, why it matters, and your core research question. Keep paragraphs short (3–4 lines max) and favor bullet points over dense prose.
+
+* **Context:** Briefly frame the domain challenge.
+* **Gap:** Identify what existing methods miss.
+* **Contribution:** Summarize what this work delivers.
+
+::: {.poster-box title="Research Objective"}
+Highlight a core hypothesis, mathematical formulation, or theorem inside a shaded `.poster-box` to break up vertical text flow.
+:::
+
+# Background
+
+Kernel density estimation is a non-parametric way to estimate the probability density function of a random variable [@Rice2007, p390].
+The kernel density estimate (KDE) is defined as:
+$$
+  \hat{f}(x) = \frac{1}{nh} \sum_{i = 1}^n K\left(\frac{x - x_i}{h}\right),
+$$ {#eq-kde}
+where $K$ is the kernel function, $h$ is the bandwidth, and $x_1, x_2, \dots, x_n$ are the observed data points. See also @SJ91.
+
+```{r}
+#| label: fig-density
+#| fig-cap: Kernel density estimate using 200 simulated data points from N(0,1).
+#| echo: false
+#| message: false
+
+library(tidyverse)
+set.seed(2022 - 12 - 20)
+df <- tibble(x = rnorm(200))
+df |>
+  ggplot(aes(x = x)) +
+  geom_density(bw = "sj") +
+  geom_rug()
+```
+
+::: {.col-break}
+:::
+
+# Methods
+
+Describe your model, experimental setup, or data pipeline concisely.
+
+$$
+\hat{y}_{i} = \beta_0 + \sum_{j=1}^{p} f_j(x_{ij}) + \varepsilon_i
+$$
+
+1. **Data Collection:** Sample size, timeframe, and key variables.
+2. **Model Architecture:** Key estimation or algorithmic innovation.
+3. **Validation:** Cross-validation or benchmark comparison setup.
+
+# Results
+
+Present primary empirical or simulation results using high-contrast figures with large axis labels (at least 18–24 pt at final print scale).
+
+## Experiment 1
+
+Findings from the first experiment.
+
+```{r}
+#| label: fig-results-experiment1
+#| fig-cap: "Comparison of predictive accuracy across benchmark datasets."
+#| fig-width: 10
+#| fig-height: 6
+# Insert R or Python plotting code here
+```
+
+## Experiment 2
+
+Findings from the second experiment.
+
+```{r}
+#| label: fig-results-experiment2
+#| fig-cap: "Comparison of predictive accuracy across benchmark datasets."
+#| fig-width: 10
+#| fig-height: 6
+# Insert R or Python plotting code here
+```
+
+# Discussion & next steps
+
+- **Practical impact:** What practitioners or researchers can do differently based on your findings.
+- **Limitations & future work:** Brief note on boundary conditions and ongoing extensions.
+
+::: {.takeaway .quiet label="Impact" scale="1.2"}
+Explain some tangible impact from your work.
+:::
+
+# References, code & acknowledgements
+
+::: {#refs}
+:::
+
+::: {.qr url="https://github.com/quarto-monash" label="https://github.com/quarto-monash"}
+:::
+
+We wish to thank...
+
+Funding: ARC DP000000001 • ARC DP000000002

@@ -1,0 +1,45 @@
+meta:
+  name:
+    short: Monash
+    full: Monash University
+  link:
+    home: https://www.monash.edu
+
+color:
+  palette:
+    monash-blue: "#006DAE"
+    monash-dark-blue: "#004C7A"
+    monash-charcoal: "#1A1A1A"
+    monash-grey: "#5A5A5A"
+    monash-light-grey: "#F2F4F7"
+    monash-purple: "#6F2C91"
+    monash-teal: "#008A96"
+    white: "#FFFFFF"
+  foreground: monash-charcoal
+  background: white
+  primary: monash-blue
+  secondary: monash-dark-blue
+  tertiary: monash-teal
+  light: monash-light-grey
+  dark: monash-charcoal
+
+typography:
+  fonts:
+    - family: Helvetica Neue
+      source: system
+    - family: Arial
+      source: system
+    - family: Fira Sans
+      source: google
+    - family: Fira Code
+      source: google
+  base:
+    family: Helvetica Neue, Arial, Fira Sans, sans-serif
+  headings:
+    family: Helvetica Neue, Arial, Fira Sans, sans-serif
+    weight: 700
+  monospace:
+    family: Fira Code, monospace
+
+logo:
+  medium: logos/monash-stacked-reversed-white.svg
