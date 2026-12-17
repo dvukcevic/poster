@@ -28,7 +28,7 @@ poster:
   logo-height: 90mm
   footer:
     left: "Australian Statistical Conference 2026"
-    center: "github.com/quarto-monash"
+    center: "github.com/dvukcevic"
     right: "marie.curie@monash.edu"
 ---
 
@@ -129,7 +129,7 @@ Explain some tangible impact from your work.
 ::: {#refs}
 :::
 
-::: {.qr url="https://github.com/quarto-monash" label="https://github.com/quarto-monash"}
+::: {.qr url="https://github.com/dvukcevic/poster" label="https://github.com/dvukcevic/poster"}
 :::
 
 We wish to thank...
